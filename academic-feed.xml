@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>AI 学术小猫爪 · 不烦</title><link>https://muse.ai</link><description>每天 1–2 篇值得读的 AI 论文：多 agent、AI 生图、如何更高效使用 AI。公开来源，通俗导读。</description><language>zh-CN</language><image><url>https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.webp</url><title>AI 学术小猫爪</title><link>https://muse.ai</link></image>
+<rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0"><channel><title>AI 学术小猫爪 · 不烦</title><link>https://muse.ai</link><description>每天 1–2 篇值得读的 AI 论文：多 agent、AI 生图、如何更高效使用 AI。公开来源，通俗导读。</description><language>zh-CN</language><image><url>https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.svg</url><title>AI 学术小猫爪</title><link>https://muse.ai</link></image>
 <item><title>🐱 多加几个 Agent，到底买到了什么？（多 Agent 对照实验）</title><guid isPermaLink="false">ai-academic-2026-12-29-1</guid><pubDate>Tue, 29 Dec 2026 00:54:00 +0800</pubDate><description>&lt;div style="font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:760px;margin:0 auto;background:#fffafc"&gt;
-&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.webp" style="width:100%;border-radius:16px;display:block"/&gt;
+&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.svg" style="width:100%;border-radius:16px;display:block"/&gt;
 &lt;div style="background:#ffe5ec;border-radius:0 0 16px 16px;padding:18px 20px;margin-top:-6px"&gt;
 &lt;div style="font-size:13px;letter-spacing:2px;color:#ff5d8f"&gt;🐱 AI 学术小猫爪 · 2026-12-29&lt;/div&gt;
 &lt;div style="font-size:23px;font-weight:700;color:#5a189a;margin-top:6px;line-height:1.4"&gt;多加几个 Agent，到底买到了什么？&lt;/div&gt;
@@ -12,7 +12,7 @@
 &lt;h2 style="font-size:19px;color:#9d4edd;margin:26px 0 10px"&gt;🐾 原文入口&lt;/h2&gt;
 &lt;div style="line-height:2"&gt;&lt;a href="https://arxiv.org/abs/2612.28759" style="color:#c9184a"&gt;📄 arXiv 原文页（HTML 全文 + PDF + 图表）&lt;/a&gt;&lt;br/&gt;作者：Max Ruiz Luyten 等 · 2026-12-17 · arXiv:2612.28759&lt;/div&gt;
 &lt;div style="margin-top:28px;text-align:center;color:#ff8fab;font-size:15px"&gt;🐾 🐾 🐾 &amp;nbsp;小猫爪编辑部 · 不烦选稿&amp;nbsp; 🐾 🐾 🐾&lt;/div&gt;&lt;/div&gt;</description><content:encoded>&lt;div style="font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:760px;margin:0 auto;background:#fffafc"&gt;
-&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.webp" style="width:100%;border-radius:16px;display:block"/&gt;
+&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.svg" style="width:100%;border-radius:16px;display:block"/&gt;
 &lt;div style="background:#ffe5ec;border-radius:0 0 16px 16px;padding:18px 20px;margin-top:-6px"&gt;
 &lt;div style="font-size:13px;letter-spacing:2px;color:#ff5d8f"&gt;🐱 AI 学术小猫爪 · 2026-12-29&lt;/div&gt;
 &lt;div style="font-size:23px;font-weight:700;color:#5a189a;margin-top:6px;line-height:1.4"&gt;多加几个 Agent，到底买到了什么？&lt;/div&gt;
@@ -22,9 +22,9 @@
 &lt;div style="background:#f3e8ff;border-radius:12px;padding:16px 18px;line-height:1.85;color:#4a4458;font-size:15px"&gt;Should developers optimize a single-agent system (SAS) or build a multi-agent system (MAS)? … With the newest models tested (Sonnet 5 and Gemini 3.8 Flash), SAS match or beat every MAS across our benchmarks, usually at lower cost (up to three times cheaper) and up to three times lower median latency. … These results support a practical default on modern backbones: optimize a SAS first, and add agents only when a controlled comparison shows that they help.（摘要节选，全文见原文链接；CC BY 4.0）&lt;/div&gt;
 &lt;h2 style="font-size:19px;color:#9d4edd;margin:26px 0 10px"&gt;🐾 原文入口&lt;/h2&gt;
 &lt;div style="line-height:2"&gt;&lt;a href="https://arxiv.org/abs/2612.28759" style="color:#c9184a"&gt;📄 arXiv 原文页（HTML 全文 + PDF + 图表）&lt;/a&gt;&lt;br/&gt;作者：Max Ruiz Luyten 等 · 2026-12-17 · arXiv:2612.28759&lt;/div&gt;
-&lt;div style="margin-top:28px;text-align:center;color:#ff8fab;font-size:15px"&gt;🐾 🐾 🐾 &amp;nbsp;小猫爪编辑部 · 不烦选稿&amp;nbsp; 🐾 🐾 🐾&lt;/div&gt;&lt;/div&gt;</content:encoded><media:content url="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.webp" medium="image" /></item>
+&lt;div style="margin-top:28px;text-align:center;color:#ff8fab;font-size:15px"&gt;🐾 🐾 🐾 &amp;nbsp;小猫爪编辑部 · 不烦选稿&amp;nbsp; 🐾 🐾 🐾&lt;/div&gt;&lt;/div&gt;</content:encoded><media:content url="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.svg" medium="image" /></item>
 <item><title>🐱 Code as Pixels：代码改像素，扩散负责好看（AI 生图）</title><guid isPermaLink="false">ai-academic-2026-12-29-2</guid><pubDate>Tue, 29 Dec 2026 00:54:00 +0800</pubDate><description>&lt;div style="font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:760px;margin:0 auto;background:#fffafc"&gt;
-&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.webp" style="width:100%;border-radius:16px;display:block"/&gt;
+&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.svg" style="width:100%;border-radius:16px;display:block"/&gt;
 &lt;div style="background:#ffe5ec;border-radius:0 0 16px 16px;padding:18px 20px;margin-top:-6px"&gt;
 &lt;div style="font-size:13px;letter-spacing:2px;color:#ff5d8f"&gt;🐱 AI 学术小猫爪 · 2026-12-29&lt;/div&gt;
 &lt;div style="font-size:23px;font-weight:700;color:#5a189a;margin-top:6px;line-height:1.4"&gt;Code as Pixels：让代码直接改像素，扩散模型负责好看&lt;/div&gt;
@@ -35,7 +35,7 @@
 &lt;h2 style="font-size:19px;color:#9d4edd;margin:26px 0 10px"&gt;🐾 原文入口&lt;/h2&gt;
 &lt;div style="line-height:2"&gt;&lt;a href="https://arxiv.org/abs/2612.17346" style="color:#c9184a"&gt;📄 arXiv 原文页（HTML 全文 + PDF + 图表）&lt;/a&gt;&lt;br/&gt;作者：Hongyang Du 等 · 2026-12-10 · arXiv:2612.17346&lt;/div&gt;
 &lt;div style="margin-top:28px;text-align:center;color:#ff8fab;font-size:15px"&gt;🐾 🐾 🐾 &amp;nbsp;小猫爪编辑部 · 不烦选稿&amp;nbsp; 🐾 🐾 🐾&lt;/div&gt;&lt;/div&gt;</description><content:encoded>&lt;div style="font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;max-width:760px;margin:0 auto;background:#fffafc"&gt;
-&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.webp" style="width:100%;border-radius:16px;display:block"/&gt;
+&lt;img src="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.svg" style="width:100%;border-radius:16px;display:block"/&gt;
 &lt;div style="background:#ffe5ec;border-radius:0 0 16px 16px;padding:18px 20px;margin-top:-6px"&gt;
 &lt;div style="font-size:13px;letter-spacing:2px;color:#ff5d8f"&gt;🐱 AI 学术小猫爪 · 2026-12-29&lt;/div&gt;
 &lt;div style="font-size:23px;font-weight:700;color:#5a189a;margin-top:6px;line-height:1.4"&gt;Code as Pixels：让代码直接改像素，扩散模型负责好看&lt;/div&gt;
@@ -45,5 +45,5 @@
 &lt;div style="background:#f3e8ff;border-radius:12px;padding:16px 18px;line-height:1.85;color:#4a4458;font-size:15px"&gt;We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a training-free framework that guides image diffusion with language model programs. … Code as Pixels thus pairs deterministic code for precise control with diffusion for realistic generation and editing.（摘要节选，全文见原文链接；CC BY 4.0）&lt;/div&gt;
 &lt;h2 style="font-size:19px;color:#9d4edd;margin:26px 0 10px"&gt;🐾 原文入口&lt;/h2&gt;
 &lt;div style="line-height:2"&gt;&lt;a href="https://arxiv.org/abs/2612.17346" style="color:#c9184a"&gt;📄 arXiv 原文页（HTML 全文 + PDF + 图表）&lt;/a&gt;&lt;br/&gt;作者：Hongyang Du 等 · 2026-12-10 · arXiv:2612.17346&lt;/div&gt;
-&lt;div style="margin-top:28px;text-align:center;color:#ff8fab;font-size:15px"&gt;🐾 🐾 🐾 &amp;nbsp;小猫爪编辑部 · 不烦选稿&amp;nbsp; 🐾 🐾 🐾&lt;/div&gt;&lt;/div&gt;</content:encoded><media:content url="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.webp" medium="image" /></item>
+&lt;div style="margin-top:28px;text-align:center;color:#ff8fab;font-size:15px"&gt;🐾 🐾 🐾 &amp;nbsp;小猫爪编辑部 · 不烦选稿&amp;nbsp; 🐾 🐾 🐾&lt;/div&gt;&lt;/div&gt;</content:encoded><media:content url="https://raw.githubusercontent.com/watereggman/bufan-feeds-b78a04ebf66a/main/assets/academic-banner.svg" medium="image" /></item>
 </channel></rss>
